@@ -3,6 +3,6 @@
   "repo": "nix-wasm",
   "branch": "main",
   "private": false,
-  "rev": "390aa4d2481e16dd5db10415b26f8c8149e87b0a",
-  "sha256": "1hlv7cy0fyv2sffv4wzpjc0nzibc8ap6ga5fr37dmlqlc5c7si59"
+  "rev": "5725f80f3f36d7283376aa451426bbeb022e85dc",
+  "sha256": "1y6j8k1d3s7a27qld682x9m9h86kzfiy7ddi2vds1y6682bgnas0"
 }
