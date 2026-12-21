@@ -1,8 +1,8 @@
 {
   "owner": "maralorn",
   "repo": "nix-wasm",
-  "branch": "main",
+  "branch": "mott/ghc-wasm-meta-git",
   "private": false,
-  "rev": "26d1e3545b6ce98de219747ae0ab63959399c3b5",
-  "sha256": "0a07a71nwpj65smw6ihgwq7ydb80xwcy4ga8w2s7s12wpr9m1apf"
+  "rev": "094a12ad528dc630fccfd90037b512221371d254",
+  "sha256": "0j8774ahlh6c0yhwwcjjq6aig32py6mr64ypms47cssa7dkrircg"
 }
